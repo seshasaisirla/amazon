@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+        <div class="logo">
+            ShopEase
+        </div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Offers</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="icons">
+            <i class="fas fa-search"></i>
+            <i class="fas fa-user"></i>
+
+            <div class="cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="count">0</span>
+            </div>
+        </div>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>Big Fashion Sale</h1>
+
+            <p>Up to 70% OFF on Premium Collections</p>
+
+            <button>Shop Now</button>
+
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+
+    <section class="categories">
+
+        <h2>Shop By Category</h2>
+
+        <div class="category-container">
+
+            <div class="category">Fashion</div>
+            <div class="category">Electronics</div>
+            <div class="category">Shoes</div>
+            <div class="category">Accessories</div>
+
+        </div>
+
+    </section>
+
+    <!-- Products -->
+
+    <section class="products">
+
+        <h2>Featured Products</h2>
+
+        <div class="product-grid">
+
+            <div class="card">
+
+                <img src="https://picsum.photos/250?1">
+
+                <h3>Smart Watch</h3>
+
+                <p>$99</p>
+
+                <button onclick="addCart()">Add to Cart</button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://picsum.photos/250?2">
+
+                <h3>Running Shoes</h3>
+
+                <p>$79</p>
+
+                <button onclick="addCart()">Add to Cart</button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://picsum.photos/250?3">
+
+                <h3>Wireless Headphones</h3>
+
+                <p>$120</p>
+
+                <button onclick="addCart()">Add to Cart</button>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://picsum.photos/250?4">
+
+                <h3>Backpack</h3>
+
+                <p>$45</p>
+
+                <button onclick="addCart()">Add to Cart</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 ShopEase | All Rights Reserved</p>
+
+    </footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
